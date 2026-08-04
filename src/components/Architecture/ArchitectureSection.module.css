@@ -1,0 +1,113 @@
+.architectureSection {
+  background-color: var(--color-slate-900);
+  color: var(--color-slate-100);
+}
+
+.architectureSection :global(.section-title) {
+  color: var(--color-white);
+}
+
+.architectureSection :global(.section-subtitle) {
+  color: var(--color-slate-400);
+}
+
+.workflowGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+  margin-top: 3rem;
+  position: relative;
+}
+
+@media (max-width: 1024px) {
+  .workflowGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .workflowGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.stepBox {
+  background: var(--color-slate-950);
+  border: 1px solid var(--color-slate-800);
+  padding: 1.75rem 1.5rem;
+  border-radius: var(--radius-md);
+  position: relative;
+}
+
+.stepNumber {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--color-emerald);
+  background: rgba(16, 185, 129, 0.15);
+  border: 1px solid rgba(16, 185, 129, 0.3);
+  padding: 0.25rem 0.6rem;
+  border-radius: var(--radius-sm);
+  display: inline-block;
+  margin-bottom: 1.25rem;
+}
+
+.stepTitle {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--color-white);
+  margin-bottom: 0.5rem;
+}
+
+.stepDesc {
+  font-size: 0.85rem;
+  color: var(--color-slate-400);
+  line-height: 1.5;
+}
+
+.securityMatrix {
+  margin-top: 3.5rem;
+  background: rgba(15, 23, 42, 0.6);
+  border: 1px solid var(--color-slate-800);
+  border-radius: var(--radius-lg);
+  padding: 2rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+@media (max-width: 768px) {
+  .securityMatrix {
+    grid-template-columns: 1fr;
+  }
+}
+
+.matrixColumnTitle {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--color-white);
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.matrixList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.matrixItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  font-size: 0.875rem;
+  color: var(--color-slate-300);
+}
+
+.matrixIconCheck {
+  color: var(--color-emerald);
+  flex-shrink: 0;
+  margin-top: 2px;
+}

@@ -1,0 +1,503 @@
+.analyzerSection {
+  background-color: var(--color-slate-50);
+}
+
+.uploadContainer {
+  background: var(--color-white);
+  border: 2px dashed var(--color-slate-300);
+  border-radius: var(--radius-lg);
+  padding: 3rem 2rem;
+  text-align: center;
+  transition: all var(--transition-normal);
+  cursor: pointer;
+  margin-bottom: 2.5rem;
+}
+
+.uploadContainer:hover, .uploadDragOver {
+  border-color: var(--color-emerald);
+  background-color: var(--color-emerald-bg);
+}
+
+.uploadIconCircle {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background-color: var(--color-emerald-bg);
+  color: var(--color-forest);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.25rem;
+  border: 1px solid var(--color-emerald-light);
+}
+
+.uploadTitle {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--color-slate-900);
+  margin-bottom: 0.5rem;
+}
+
+.uploadDesc {
+  font-size: 0.9rem;
+  color: var(--color-slate-500);
+  max-width: 32rem;
+  margin: 0 auto 1.5rem auto;
+}
+
+.uploadActions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.fileInputHidden {
+  display: none;
+}
+
+.uploadBtn {
+  background-color: var(--color-slate-900);
+  color: var(--color-white);
+  padding: 0.65rem 1.35rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  border-radius: var(--radius-md);
+  border: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: background-color var(--transition-fast);
+}
+
+.uploadBtn:hover {
+  background-color: var(--color-slate-800);
+}
+
+.demoBtn {
+  background-color: var(--color-white);
+  color: var(--color-forest);
+  border: 1px solid var(--color-forest);
+  padding: 0.65rem 1.35rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: all var(--transition-fast);
+}
+
+.demoBtn:hover {
+  background-color: var(--color-emerald-bg);
+}
+
+/* Diagnostic Stat Panel */
+.statsRow {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.25rem;
+  margin-bottom: 2rem;
+}
+
+.statBox {
+  background: var(--color-white);
+  border: var(--border-swiss);
+  border-radius: var(--radius-md);
+  padding: 1.25rem 1.5rem;
+  position: relative;
+  box-shadow: var(--shadow-sm);
+}
+
+.statBoxTitle {
+  font-size: 0.75rem;
+  font-family: var(--font-mono);
+  text-transform: uppercase;
+  color: var(--color-slate-500);
+  margin-bottom: 0.35rem;
+}
+
+.statBoxVal {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--color-slate-950);
+  line-height: 1;
+}
+
+.statBoxDanger {
+  border-left: 4px solid var(--color-danger);
+}
+.statBoxDanger .statBoxVal { color: var(--color-danger); }
+
+.statBoxSuccess {
+  border-left: 4px solid var(--color-emerald);
+}
+.statBoxSuccess .statBoxVal { color: var(--color-emerald); }
+
+.statBoxForest {
+  border-left: 4px solid var(--color-forest);
+}
+
+/* Controls Toolbar */
+.toolbar {
+  background: var(--color-white);
+  border: var(--border-swiss);
+  border-radius: var(--radius-md) var(--radius-md) 0 0;
+  padding: 1.25rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.searchBox {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: var(--color-slate-50);
+  border: 1px solid var(--color-slate-300);
+  padding: 0.5rem 0.85rem;
+  border-radius: var(--radius-md);
+  min-width: 260px;
+}
+
+.searchInput {
+  border: none;
+  background: transparent;
+  outline: none;
+  font-size: 0.875rem;
+  width: 100%;
+}
+
+.filterTabs {
+  display: flex;
+  gap: 0.35rem;
+  background: var(--color-slate-100);
+  padding: 0.25rem;
+  border-radius: var(--radius-md);
+}
+
+.tabBtn {
+  border: none;
+  background: transparent;
+  padding: 0.4rem 0.85rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--color-slate-600);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.tabBtnActive {
+  background: var(--color-white);
+  color: var(--color-slate-950);
+  box-shadow: var(--shadow-sm);
+}
+
+.actionButtonGroup {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.btnSm {
+  padding: 0.45rem 0.85rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  border: 1px solid var(--color-slate-300);
+  background: var(--color-white);
+  color: var(--color-slate-800);
+  transition: all var(--transition-fast);
+}
+
+.btnSm:hover {
+  background: var(--color-slate-100);
+}
+
+.btnDangerSm {
+  background: var(--color-danger-bg);
+  border-color: var(--color-danger-border);
+  color: var(--color-danger);
+}
+.btnDangerSm:hover {
+  background: #FEE2E2;
+}
+
+/* Policy Table styling */
+.tableWrapper {
+  background: var(--color-white);
+  border-left: var(--border-swiss);
+  border-right: var(--border-swiss);
+  border-bottom: var(--border-swiss);
+  overflow-x: auto;
+}
+
+.policyTable {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 0.85rem;
+}
+
+.policyTable th {
+  background-color: var(--color-slate-900);
+  color: var(--color-slate-200);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 0.85rem 1rem;
+  font-weight: 600;
+}
+
+.policyTable td {
+  padding: 1rem;
+  border-bottom: 1px solid var(--color-slate-200);
+  vertical-align: middle;
+}
+
+.rowRemove {
+  background-color: rgba(239, 68, 68, 0.04);
+}
+
+.rowKeep {
+  background-color: rgba(16, 185, 129, 0.04);
+}
+
+.policyIdBadge {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  color: var(--color-slate-900);
+  background: var(--color-slate-100);
+  padding: 0.2rem 0.5rem;
+  border-radius: var(--radius-sm);
+  display: inline-block;
+}
+
+.policyName {
+  font-weight: 700;
+  color: var(--color-slate-900);
+}
+
+.interfaceTag {
+  font-size: 0.75rem;
+  color: var(--color-slate-600);
+  font-family: var(--font-mono);
+}
+
+.actionToggleGroup {
+  display: inline-flex;
+  background: var(--color-slate-100);
+  border-radius: var(--radius-sm);
+  padding: 2px;
+}
+
+.toggleBtn {
+  border: none;
+  background: transparent;
+  padding: 0.25rem 0.6rem;
+  font-size: 0.7rem;
+  font-weight: 700;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  color: var(--color-slate-500);
+}
+
+.toggleBtnRemoveActive {
+  background: var(--color-danger);
+  color: var(--color-white);
+}
+
+.toggleBtnKeepActive {
+  background: var(--color-forest);
+  color: var(--color-white);
+}
+
+.badgeUnused {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  background: var(--color-danger-bg);
+  color: var(--color-danger);
+  font-weight: 700;
+  font-size: 0.7rem;
+  padding: 0.2rem 0.5rem;
+  border-radius: var(--radius-sm);
+}
+
+.badgeActive {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  background: var(--color-emerald-bg);
+  color: var(--color-forest);
+  font-weight: 700;
+  font-size: 0.7rem;
+  padding: 0.2rem 0.5rem;
+  border-radius: var(--radius-sm);
+}
+
+/* Bottom Report & Export Footer */
+.exportFooter {
+  background: var(--color-white);
+  border-left: var(--border-swiss);
+  border-right: var(--border-swiss);
+  border-bottom: var(--border-swiss);
+  border-radius: 0 0 var(--radius-md) var(--radius-md);
+  padding: 1.5rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.exportInfo {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.exportIcon {
+  color: var(--color-forest);
+}
+
+.exportTitle {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--color-slate-900);
+}
+
+.exportSubtitle {
+  font-size: 0.8rem;
+  color: var(--color-slate-500);
+}
+
+.exportBtns {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.pdfBtn {
+  background: var(--color-forest);
+  color: var(--color-white);
+  border: 1px solid var(--color-forest-dark);
+  padding: 0.85rem 1.5rem;
+  font-size: 0.9rem;
+  font-weight: 700;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  box-shadow: var(--shadow-sm);
+  transition: all var(--transition-fast);
+}
+
+.pdfBtn:hover {
+  background: var(--color-forest-light);
+  transform: translateY(-1px);
+}
+
+.emailBtn {
+  background: var(--color-white);
+  color: var(--color-slate-800);
+  border: 1px solid var(--color-slate-300);
+  padding: 0.85rem 1.35rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: all var(--transition-fast);
+}
+
+.emailBtn:hover {
+  background: var(--color-slate-100);
+}
+
+/* Archive Modal overlay */
+.modalBackdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.75);
+  backdrop-filter: blur(5px);
+  z-index: 2000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+}
+
+.modalContent {
+  background: var(--color-white);
+  border-radius: var(--radius-lg);
+  width: 100%;
+  max-width: 520px;
+  padding: 2.25rem;
+  box-shadow: var(--shadow-xl);
+  position: relative;
+}
+
+.modalTitle {
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: var(--color-slate-950);
+  margin-bottom: 0.5rem;
+}
+
+.modalText {
+  font-size: 0.9rem;
+  color: var(--color-slate-600);
+  margin-bottom: 1.5rem;
+  line-height: 1.5;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.formLabel {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--color-slate-800);
+}
+
+.formInput {
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--color-slate-300);
+  border-radius: var(--radius-md);
+  font-size: 0.9rem;
+  outline: none;
+}
+
+.formInput:focus {
+  border-color: var(--color-emerald);
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.15);
+}
+
+.modalCloseBtn {
+  position: absolute;
+  top: 1.25rem;
+  right: 1.25rem;
+  background: none;
+  border: none;
+  color: var(--color-slate-400);
+  cursor: pointer;
+}
